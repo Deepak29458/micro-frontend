@@ -1,3 +1,10 @@
-<p>appcomp1 works!</p>
-
-<app-shared1></app-shared1>
+<div class="container mt-4">
+    <div class="row">
+        <!-- Use *ngFor to loop through appliances -->
+        <div class="col-md-4 mb-4" *ngFor="let item of appliance; let i = index">
+            <div class="card" >
+                <img [src]="item.image" class="card-img-top" [alt]="item.titel" />
+            </div>
+        </div>
+    </div>
+</div>

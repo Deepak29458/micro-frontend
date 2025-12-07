@@ -1,4 +1,4 @@
-body {
+/* body {
   background-color: #282c34;
   min-height: 100vh;
   box-sizing: border-box;
@@ -25,4 +25,8 @@ body {
 
 .remotes-col {
   display: table-cell;
+} */
+
+.form-control-search{
+  width: 500px;
 }
